@@ -77,13 +77,13 @@
 
     <rect x="802" y="193" width="87" height="53" rx="10" fill="#EEF4FF"/>
     <text x="814" y="211" fill="#7A88A2" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">TECH SIGNALS</text>
-    <text x="814" y="234" fill="#244C9A" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Technology</text>
+    <text x="814" y="234" fill="#244C9A" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Stack ready</text>
     <rect x="898" y="193" width="87" height="53" rx="10" fill="#EAF9F5"/>
     <text x="910" y="211" fill="#738A84" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">PEOPLE</text>
-    <text x="910" y="234" fill="#15876E" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Discovery</text>
+    <text x="910" y="234" fill="#15876E" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">People found</text>
     <rect x="994" y="193" width="98" height="53" rx="10" fill="#FFF5E9"/>
     <text x="1006" y="211" fill="#9A856A" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">HIRING</text>
-    <text x="1006" y="234" fill="#C77A28" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Activity</text>
+    <text x="1006" y="234" fill="#C77A28" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Open roles</text>
 
     <text x="802" y="269" fill="#46546D" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Signals across the digital landscape</text>
     <path d="M805 298h282" stroke="#E8ECF3"/>

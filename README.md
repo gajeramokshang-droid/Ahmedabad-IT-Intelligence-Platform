@@ -32,6 +32,18 @@ Bring the signals together in one beautifully organized workspace.
 
 > **The idea:** make company research feel less like hunting across tabs and more like seeing the whole picture.
 
+## 👀 Take a look inside
+
+<div align="center">
+
+<img src="assets/product-preview.svg" alt="Illustrated preview of the Ahmedabad IT Intelligence Platform research screen" width="100%">
+
+<sub>An illustrated preview based on the platform's company research experience.</sub>
+
+</div>
+
+<br />
+
 ## ✨ Inside the platform
 
 <table>
